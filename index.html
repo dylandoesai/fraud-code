@@ -60,6 +60,19 @@
       ]
     },
     {
+      "@type": "BookSeries",
+      "@id": "https://dylandoesai.github.io/fraud-code/#series",
+      "name": "Fraud Code",
+      "url": "https://dylandoesai.github.io/fraud-code/",
+      "author": {
+        "@id": "https://dylandoesai.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://dylandoesai.github.io/#org"
+      },
+      "inLanguage": "en"
+    },
+    {
       "@type": "Book",
       "@id": "https://dylandoesai.github.io/fraud-code/#novel",
       "name": "Fraud Code: A Dark-Comedy AI Conspiracy Thriller",
@@ -90,7 +103,11 @@
       "genre": [
         "Technothriller",
         "Dark comedy"
-      ]
+      ],
+      "isPartOf": {
+        "@id": "https://dylandoesai.github.io/fraud-code/#series"
+      },
+      "position": 1
     },
     {
       "@type": "PodcastSeries",
@@ -161,14 +178,67 @@
       "@type": "Book",
       "@id": "https://dylandoesai.github.io/fraud-code/#book-2",
       "name": "Fraud Code: Open Weight",
-      "author": { "@id": "https://dylandoesai.github.io/#org" },
-      "publisher": { "@id": "https://dylandoesai.github.io/#org" },
+      "author": {
+        "@id": "https://dylandoesai.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://dylandoesai.github.io/#org"
+      },
       "inLanguage": "en",
       "image": "https://dylandoesai.github.io/fraud-code/assets/cover-fraud-code-book2.jpg",
       "url": "https://dylandoesai.github.io/fraud-code/#book-2",
       "creativeWorkStatus": "Coming soon",
-      "isPartOf": { "@type": "BookSeries", "name": "Fraud Code" },
+      "isPartOf": {
+        "@id": "https://dylandoesai.github.io/fraud-code/#series"
+      },
       "position": 2
+    },
+    {
+      "@type": "Book",
+      "@id": "https://dylandoesai.github.io/fraud-code/#book-3",
+      "name": "Fraud Code: Unit Zero",
+      "author": {
+        "@id": "https://dylandoesai.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://dylandoesai.github.io/#org"
+      },
+      "inLanguage": "en",
+      "image": "https://dylandoesai.github.io/fraud-code/assets/cover-fraud-code-book3.jpg",
+      "url": "https://dylandoesai.github.io/fraud-code/#book-3",
+      "creativeWorkStatus": "Coming soon",
+      "isPartOf": {
+        "@id": "https://dylandoesai.github.io/fraud-code/#series"
+      },
+      "position": 3
+    },
+    {
+      "@type": "Audiobook",
+      "@id": "https://dylandoesai.github.io/fraud-code/#audiobook",
+      "name": "FRAUD CODE: Book 1 — Unabridged Audiobook",
+      "readBy": {
+        "@type": "Person",
+        "name": "Dylan (AI Digital Voice)"
+      },
+      "bookFormat": "https://schema.org/AudiobookFormat",
+      "abridged": false,
+      "duration": "PT2H35M41S",
+      "inLanguage": "en-US",
+      "genre": "Thriller",
+      "isFamilyFriendly": false,
+      "url": "https://dylandoesai.github.io/fraud-code/#audiobook",
+      "image": "https://dylandoesai.github.io/fraud-code/assets/audiobook-cover.webp",
+      "author": {
+        "@id": "https://dylandoesai.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://dylandoesai.github.io/#org"
+      },
+      "creativeWorkStatus": "Coming soon",
+      "sameAs": "https://dylandoesai.github.io/audiobooks/#fraud-code",
+      "exampleOfWork": {
+        "@id": "https://dylandoesai.github.io/fraud-code/#novel"
+      }
     }
   ]
 }

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dylandoesai.github.io/fraud-code/sitemap.xml
